@@ -53,7 +53,7 @@ I am Junteng Liu, a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong
 
 Also available on the [Publications page]({{ '/publications/' | relative_url }}).
 
-## Contact
+## Contact Information
 
 - **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - **GitHub:** [https://github.com/Vicent0205](https://github.com/Vicent0205)
